@@ -1,0 +1,14 @@
+use this data for AI helping 
+
+# SmartEducation.sbs - Environment Configuration
+
+# GLM-5 API Configuration (Zhipu AI)
+GLM5_API_KEY=863c4987b94a40ca9d948239216f3f0b.ZW1lJlPtF6vq0o3m
+GLM5_BASE_URL=https://open.bigmodel.cn/api/paas/v4/
+GLM5_MODEL=glm-4
+
+# Google API Key
+GOOGLE_API_KEY=AIzaSyAd-S2NjKR86Cb3mnd49a1JIM44apgNirQ
+
+add togethr.ai key  2a04bb8e3a549176ed4b52f0ea632fc463de859581d8e2adbc1298cc1783548e
+and  key_CUJoQk5chstN2WCQmjzJT 
